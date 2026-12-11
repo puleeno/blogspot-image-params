@@ -1,15 +1,23 @@
 {
     "name": "puleeno/blogspot-image-params",
-    "autoload": {
-        "psr-4": {
-            "Puleeno\\Blogspot\\ImageParams\\": "src/"
-        }
-    },
+    "description": "Parse and build Google/Blogger (blogspot/googleusercontent) image URL parameters: sizing (s#, w#, h#), cropping, output formats (rj/rp/rw/rg), quality and editing tokens.",
+    "type": "library",
+    "license": "GPL-2.0-or-later",
     "authors": [
         {
             "name": "Puleeno Nguyen",
             "email": "puleeno@gmail.com"
         }
     ],
-    "require": {}
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Puleeno\\Blogspot\\ImageParams\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run-tests.php"
+    }
 }
