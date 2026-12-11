@@ -1,0 +1,15 @@
+{
+    "name": "puleeno/blogspot-image-params",
+    "autoload": {
+        "psr-4": {
+            "Puleeno\\Blogspot\\ImageParams\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Puleeno Nguyen",
+            "email": "puleeno@gmail.com"
+        }
+    ],
+    "require": {}
+}
